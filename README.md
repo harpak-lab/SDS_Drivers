@@ -6,9 +6,21 @@ Code for Ming and Harpak, 2026. "Drivers of systemic male-female allele frequenc
 
 Data for each biobank was obtained from their respective platforms
 
-gnomAD: VCF files from gnomAD v3 are freely available on the gnomAD website https://gnomad.broadinstitute.org/data#v3
-UK Biobank: Data was collected on the UKB Research Analysis Platform (UKBRAP). Sample and initial SNP filtering was performed on the platform directly
-All of Us: Data was collected on the AoU Researcher Workbench. As with UKB, sample and SNP filtering was performed on the workbench.
+### gnomAD
+
+VCF files from gnomAD v3 are freely available on the gnomAD website https://gnomad.broadinstitute.org/data#v3
+
+### UK Biobank
+
+Data was collected on the UKB Research Analysis Platform (UKBRAP). Sample and initial SNP filtering was performed on the platform directly.
+
+Pipelines for generating VCF files were performed using plink via the swiss army knife tool in the dx command line environment.
+
+### All of Us
+
+Data was collected on the AoU Researcher Workbench. As with UKB, sample and SNP filtering was performed on the workbench.
+
+Pipelines for generating VCF files were performed using python via jupyter notebooks on the workbench.
 
 ## Code
 
